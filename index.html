@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Position no CSS</title>
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+        <h1>Position no CSS</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Position: static</a></li>
+          <li><a href="#">Position: absolute</a></li>
+          <li><a href="#">Position: fixed</a></li>
+        </ul>
+      </nav>
+
+     
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Position: static</h2>
+      <p>O valor static é o padrão de todos os elementos HTML. Quando um elemento está com position: static, ele segue o fluxo normal 
+        do documento, ou seja, aparece exatamente na ordem em que está no HTML. As propriedades de posicionamento, como top, right, 
+        bottom e left, não têm efeito sobre ele. Esse comportamento significa que o navegador decide automaticamente onde o elemento 
+        deve ser exibido, e ele interage normalmente com os outros elementos da página, empurrando ou sendo empurrado conforme necessário.</p>
+      
+      <h2>Position: absolute</h2>
+      <p>o valor absolute retira o elemento do fluxo normal da página, permitindo que ele seja posicionado livremente usando as propriedades
+         top, right, bottom e left. Um elemento com position: absolute se posiciona em relação ao seu ancestral mais próximo que tenha uma posição 
+         diferente de static, geralmente um elemento com position: relative. Se não houver nenhum elemento pai posicionado, ele se posiciona em 
+         relação ao body. Por estar fora do fluxo normal, outros elementos ignoram sua presença, e ele pode ser usado para criar sobreposições, 
+         caixas flutuantes ou elementos que precisam estar localizados em pontos específicos dentro de um contêiner.</p>
+
+      <h2>Position: fixed</h2>
+      <p>O valor fixed também remove o elemento do fluxo normal da página, mas a diferença é que ele se posiciona em relação à janela do
+         navegador (viewport) e não a qualquer contêiner pai. Isso faz com que ele permaneça fixo na tela mesmo quando a página é rolada. 
+         Elementos com position: fixed são muito usados em menus fixos, botões flutuantes e barras de navegação que devem permanecer visíveis 
+         o tempo todo. Assim como o absolute, outros elementos ignoram a presença do elemento fixo, mas ele sempre mantém sua posição relativa 
+         à tela do usuário, independentemente do scroll.</p>
+    </section>
+
+
+    <section id="relative">
+        <h2>Position: relative</h2>
+
+        <div></div>
+        <div class="azul"></div>
+        <div> </div>
+    </section>
+
+    <section id="absolute">
+        <h2>Position: absolute</h2>
+
+    </section>
+
+    <section id="fixed">
+        <h2>Position: fixed</h2>
+
+    </section>
+  </main>
+</body>
+</html>
